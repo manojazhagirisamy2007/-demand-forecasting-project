@@ -1,0 +1,31 @@
+
+DEMAND FORECASTING PROJECT
+=========================
+
+1. Introduction
+This project predicts future product demand using Machine Learning.
+
+2. Dataset
+The project uses historical store sales data.
+
+3. Data Preprocessing
+Missing values and unnecessary columns were handled.
+
+4. Exploratory Data Analysis
+Sales patterns and important features were analyzed.
+
+5. Model
+Random Forest Regressor was used for demand prediction.
+
+6. Model Evaluation
+MAE: 4.335430228371806
+RMSE: 4.588302386046611
+R2 Score: 0.818208041187614
+
+7. Future Demand Forecast
+The model predicts demand for the next 7 days.
+
+8. Conclusion
+The project demonstrates how Machine Learning
+can help businesses forecast future demand
+and improve inventory planning.
